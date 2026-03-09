@@ -6,7 +6,7 @@ int main(){
     printf("enter your age: ");
     scanf("%d",&age);
     //gets the remaining \n (enter)
-    getchar();
+    while(getchar() != '\n');
     printf("enter your name: ");
     fgets(name, sizeof(name),stdin);
     //takes down the \n comes along with fgets
